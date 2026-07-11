@@ -44,7 +44,7 @@ void loop() {
   }
 
   delay(1000);
-=======
+
 #include <Wire.h>
 
 #define SDA_PIN 1
