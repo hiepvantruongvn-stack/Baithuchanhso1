@@ -2,7 +2,7 @@
 #include <Wire.h>
 
 #define SDA_PIN 1
-#define SCL_PIN 2
+#define SCL_PIN 3
 
 #define BH1750_ADDR 0x23
 
