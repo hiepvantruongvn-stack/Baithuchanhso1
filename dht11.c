@@ -1,4 +1,4 @@
-#define DHT_PIN 3
+#define DHT_PIN 5
 
 bool readDHT11(float &temperature, float &humidity) {
   uint8_t data[5] = {0, 0, 0, 0, 0};
