@@ -47,7 +47,6 @@ void loop() {
   size_t bytes_read;
 
   esp_err_t result = i2s_read(I2S_PORT, &sBuffer, sizeof(sBuffer), &bytes_read, portMAX_DELAY);
-
   if (result == ESP_OK) {
     int samples_read = bytes_read / sizeof(int16_t);
     
